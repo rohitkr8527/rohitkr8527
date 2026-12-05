@@ -1,22 +1,16 @@
 {
   "mode": "live",
   "range": {
-    "from": "2025-12-05",
-    "to": "2026-12-04"
+    "from": "2025-12-06",
+    "to": "2026-12-05"
   },
   "stats": {
-    "total": 112,
-    "active_days": 30,
+    "total": 115,
+    "active_days": 31,
     "current_streak": 0,
     "longest_streak": 4
   },
   "days": [
-    {
-      "date": "2025-12-05",
-      "github": 0,
-      "gitlab": 0,
-      "total": 0
-    },
     {
       "date": "2025-12-06",
       "github": 0,
@@ -2197,6 +2191,12 @@
     },
     {
       "date": "2026-12-04",
+      "github": 3,
+      "gitlab": 0,
+      "total": 3
+    },
+    {
+      "date": "2026-12-05",
       "github": 0,
       "gitlab": 0,
       "total": 0
