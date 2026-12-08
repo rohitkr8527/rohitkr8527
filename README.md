@@ -1,7 +1,5 @@
 # Hi there 👋 I'm Rohit Kumar
 
-<img align="right" width="214" src="./profile-portrait.png" alt="Illustrated portrait of Rohit Kumar">
-
 **Applied AI / ML Engineer** · Data Science · Business Analytics
 
 I build grounded AI applications, deploy machine learning models, and use data to answer business questions.
@@ -99,14 +97,6 @@ I build grounded AI applications, deploy machine learning models, and use data t
 </table>
 
 [Browse all case studies →](https://rohitkr8527.github.io/work/)
-
----
-
-## 📊 GitHub Activity
-
-[![Public GitHub contribution calendar](https://ghchart.rshah.org/8e4b61/rohitkr8527)](https://github.com/rohitkr8527#contribution-activity)
-
-[Repositories](https://github.com/rohitkr8527?tab=repositories) · [Followers](https://github.com/rohitkr8527?tab=followers)
 
 ---
 
