@@ -106,16 +106,12 @@ I build grounded AI applications, deploy machine learning models, and use data t
 
 [![Public GitHub contribution calendar](https://ghchart.rshah.org/8e4b61/rohitkr8527)](https://github.com/rohitkr8527#contribution-activity)
 
-[![GitHub stars](https://img.shields.io/github/stars/rohitkr8527?style=flat&logo=github&label=Stars)](https://github.com/rohitkr8527?tab=repositories)
-[![GitHub followers](https://img.shields.io/github/followers/rohitkr8527?style=flat&logo=github&label=Followers)](https://github.com/rohitkr8527?tab=followers)
+[Repositories](https://github.com/rohitkr8527?tab=repositories) · [Followers](https://github.com/rohitkr8527?tab=followers)
 
 ---
 
 ## 🔗 Connect with Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-783B52?style=for-the-badge)](https://rohitkr8527.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitkmr8527/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-946100?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/rohitkmr8527)
-[![Email](https://img.shields.io/badge/Email-9E3F34?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohitkr7518@gmail.com)
+[Portfolio](https://rohitkr8527.github.io/) · [LinkedIn](https://www.linkedin.com/in/rohitkmr8527/) · [Hugging Face](https://huggingface.co/rohitkmr8527) · [Email](mailto:rohitkr7518@gmail.com)
 
 <sub>Adapted from <a href="https://github.com/JonasBlx">JonasBlx</a>’s profile template.</sub>
